@@ -1,0 +1,15 @@
+{
+  "name": "Монета Ботев",
+  "symbol": "БОТЕВ",
+  "description": "Официална монета Ботев - Фен токен за Ботев Plovdiv",
+  "image": "https://raw.githubusercontent.com/cryptobarbov-gif/botev-coin-logo/main/botev-logo.png",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/cryptobarbov-gif/botev-coin-logo/main/botev-logo.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
